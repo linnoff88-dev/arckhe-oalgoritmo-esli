@@ -1,6 +1,6 @@
 # Antes do AL5 · Review your routine before automating it
 
-[![Antes do AL5: review your routine before automating it](guia/assets/banner-en.jpg)](https://inematds.github.io/oalgoritmo-esli/guia/en/)
+[![Antes do AL5: review your routine before automating it](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-oalgoritmo-esli/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ The person responsible for the routine decides how much to delegate.
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/oalgoritmo-esli/guia/en/** · [Playbook](PLAYBOOK.en.md) · [Agent](agente/AGENTE.md) (in Portuguese)
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-oalgoritmo-esli/guia/en/** · [Playbook](PLAYBOOK.en.md) · [Agent](agente/AGENTE.md) (in Portuguese)
 
 🎬 The kit's explainer video is in production. Short already published (in Portuguese):
 
@@ -24,7 +24,7 @@ Full guide (landing page + step by step): **https://inematds.github.io/oalgoritm
 
 ## Where the method comes from
 
-In this kit, INEMA’s AL1–AL5 scale helps you choose the level of autonomy. The walkthrough and readiness checklist show how we apply the method in practice.
+In this kit, ARCKHÉ AI’s AL1–AL5 scale helps you choose the level of autonomy. The walkthrough and readiness checklist show how we apply the method in practice.
 
 ## The process from start to finish
 
@@ -41,7 +41,7 @@ Antes do AL5 is an audit kit for anyone who wants to decide what to eliminate, s
 The checker uses Python 3.10+ and the standard library. The commands were tested on Linux with Python 3.12. The local kit is free to use. For the conversation, use a chat tool or assistant you already have access to.
 
 ```sh
-git clone https://github.com/inematds/oalgoritmo-esli.git
+git clone https://github.com/linnoff88-dev/arckhe-oalgoritmo-esli.git
 cd oalgoritmo-esli
 python3 -m unittest discover -s testes
 python3 kit/verificar.py kit/casos/relatorio-completo.json

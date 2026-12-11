@@ -1,6 +1,6 @@
 # Antes do AL5 · Revisa tu rutina antes de automatizarla
 
-[![Antes do AL5: revisa tu rutina antes de automatizarla](guia/assets/banner-es.jpg)](https://inematds.github.io/oalgoritmo-esli/guia/es/)
+[![Antes do AL5: revisa tu rutina antes de automatizarla](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-oalgoritmo-esli/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ La persona responsable de la rutina decide hasta dónde delegar.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/oalgoritmo-esli/guia/es/** · [Playbook](PLAYBOOK.es.md) · [Agente](agente/AGENTE.md) (en portugués)
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-oalgoritmo-esli/guia/es/** · [Playbook](PLAYBOOK.es.md) · [Agente](agente/AGENTE.md) (en portugués)
 
 🎬 El video explicativo del kit está en producción. Video corto ya publicado (en portugués):
 
@@ -24,7 +24,7 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/oalgoritmo-
 
 ## De dónde viene el método
 
-En este kit, la escala INEMA AL1–AL5 te orienta al elegir el nivel de autonomía. La guía de conversación y la ficha de preparación son nuestra aplicación práctica del método.
+En este kit, la escala ARCKHÉ AI AL1–AL5 te orienta al elegir el nivel de autonomía. La guía de conversación y la ficha de preparación son nuestra aplicación práctica del método.
 
 ## El proceso de principio a fin
 
@@ -41,7 +41,7 @@ Antes do AL5 es un kit de auditoría para quienes quieren decidir qué eliminar,
 El verificador usa Python 3.10+ y la biblioteca estándar. Los comandos se probaron en Linux con Python 3.12. El kit local es gratuito. Para la conversación, usa el chat o asistente al que ya tienes acceso.
 
 ```sh
-git clone https://github.com/inematds/oalgoritmo-esli.git
+git clone https://github.com/linnoff88-dev/arckhe-oalgoritmo-esli.git
 cd oalgoritmo-esli
 python3 -m unittest discover -s testes
 python3 kit/verificar.py kit/casos/relatorio-completo.json

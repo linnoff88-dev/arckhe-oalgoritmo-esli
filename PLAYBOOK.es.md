@@ -30,7 +30,7 @@ Usa un chat al que ya tengas acceso. Para usar la ficha verificable, necesitas G
 Desde una carpeta vacía, ejecuta:
 
 ```sh
-git clone https://github.com/inematds/oalgoritmo-esli.git .
+git clone https://github.com/linnoff88-dev/arckhe-oalgoritmo-esli.git .
 python3 -m unittest discover -s testes
 ```
 

@@ -30,7 +30,7 @@ Use a chat tool you already have access to. To use the form and run its checks, 
 From an empty folder, run the following commands.
 
 ```sh
-git clone https://github.com/inematds/oalgoritmo-esli.git .
+git clone https://github.com/linnoff88-dev/arckhe-oalgoritmo-esli.git .
 python3 -m unittest discover -s testes
 ```
 

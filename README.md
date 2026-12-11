@@ -1,6 +1,6 @@
 # Antes do AL5 · Revise a rotina antes de automatizar
 
-[![Antes do AL5: revise a rotina antes de automatizar](guia/assets/banner.jpg)](https://inematds.github.io/oalgoritmo-esli/guia/)
+[![Antes do AL5: revise a rotina antes de automatizar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-oalgoritmo-esli/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Quem decide até onde delegar é a pessoa que responde pela rotina.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/oalgoritmo-esli/guia/** · [Playbook](PLAYBOOK.md) · [Agente](agente/AGENTE.md)
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-oalgoritmo-esli/guia/** · [Playbook](PLAYBOOK.md) · [Agente](agente/AGENTE.md)
 
 🎬 O vídeo explicativo do kit está em produção. Vídeo curto já publicado:
 
@@ -24,7 +24,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/oalgoritmo
 
 ## De onde vem o método
 
-Neste kit, a escada INEMA AL1–AL5 orienta a escolha da autonomia. O roteiro e a ficha de prontidão são a nossa aplicação prática.
+Neste kit, a escada ARCKHÉ AI AL1–AL5 orienta a escolha da autonomia. O roteiro e a ficha de prontidão são a nossa aplicação prática.
 
 ## O processo, do início ao fim
 
@@ -41,7 +41,7 @@ O Antes do AL5 é um kit de auditoria para quem quer decidir o que eliminar, sim
 O verificador usa Python 3.10+ e a biblioteca padrão. Os comandos foram testados no Linux, com Python 3.12. O kit local tem custo zero. Para a conversa, use o chat ou assistente ao qual já tem acesso.
 
 ```sh
-git clone https://github.com/inematds/oalgoritmo-esli.git
+git clone https://github.com/linnoff88-dev/arckhe-oalgoritmo-esli.git
 cd oalgoritmo-esli
 python3 -m unittest discover -s testes
 python3 kit/verificar.py kit/casos/relatorio-completo.json
